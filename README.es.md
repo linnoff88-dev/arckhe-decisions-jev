@@ -1,6 +1,6 @@
 # ⚖️ Decisions × Jev
 
-[![Decisions × Jev](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Decisions × Jev](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decisions-jev/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ OpenAI lanzó la Decisions API: envías un texto o una foto con preguntas cerrad
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-decisions-jev/
 
 ## En 30 segundos
 
@@ -46,6 +46,6 @@ El modo `ao-vivo` lee `OPENAI_API_KEY` y `OPENROUTER_API_KEY` del entorno (o de 
 
 ## Relacionados
 
-- [Área JEV en ARCKHÉ Eventos](https://eventos.ARCKHÉ.pro/jev/) · [proyecto jev](https://github.com/linnoff88-dev/jev) · [curso JEV](https://linnoff88-dev.github.io/
+- [Área JEV en ARCKHÉ Eventos](https://eventos.ARCKHÉ.pro/jev/) · [proyecto jev](https://github.com/linnoff88-dev/jev) · [curso JEV](https://linnoff88-dev.github.io/arckhe-decisions-jev/
 
 Proyecto educativo independiente. Jev es un modelo de TypeSafe; Decisions API es un producto de OpenAI. Licencia MIT.
