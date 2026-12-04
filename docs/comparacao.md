@@ -21,7 +21,7 @@ Fonte: [guia Decisions da OpenAI](https://developers.openai.com/api/docs/guides/
 
 ## 2. O que dá para conferir no projeto Jev do ARCKHÉ
 
-Fonte: [linnoff88-dev/jev](https://github.com/linnoff88-dev/jev) (`jev_lab/core.py`, `reports/openrouter-smoke.json`).
+Fonte: [linnoff88-dev/jev](https://github.com/linnoff88-dev/arckhe-jev) (`jev_lab/core.py`, `reports/openrouter-smoke.json`).
 
 - Modelo `~typesafe/jev-latest` pelo OpenRouter (`/api/alpha/decisions`) ou pela API TypeSafe.
 - Requisiçêo com `state` (texto, objeto ou lista) e `questions` como **objeto** de perguntas nomeadas.

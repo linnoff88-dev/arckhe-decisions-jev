@@ -1,6 +1,6 @@
 # ⚖️ Decisions × Jev
 
-[![Decisions × Jev](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decisions-jev/
+[![Decisions × Jev](https://linnoff88-dev.github.io/arckhe-decisions-jev/guia/)](https://linnoff88-dev.github.io/arckhe-decisions-jev/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -46,6 +46,6 @@ The `ao-vivo` mode reads `OPENAI_API_KEY` and `OPENROUTER_API_KEY` from the envi
 
 ## Related
 
-- [JEV area at ARCKHÉ Eventos](https://linnoff88-dev.github.io/arckhe-ai/) · [jev project](https://github.com/linnoff88-dev/jev) · [JEV course](https://linnoff88-dev.github.io/arckhe-decisions-jev/
+- [JEV area at ARCKHÉ Eventos](https://linnoff88-dev.github.io/arckhe-ai/) · [jev project](https://github.com/linnoff88-dev/arckhe-jev) · [JEV course](https://linnoff88-dev.github.io/arckhe-decisions-jev/
 
 Independent educational project. Jev is a TypeSafe model; Decisions API is an OpenAI product. MIT license.
