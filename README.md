@@ -46,7 +46,7 @@ O modo `ao-vivo` lê `OPENAI_API_KEY` e `OPENROUTER_API_KEY` do ambiente (ou de 
 
 ## Relacionados
 
-- [Área JEV no ARCKHÉ AI Eventos](https://linnoff88-dev.github.io/arckhe-decisions-jev/) · [projeto jev](https://github.com/linnoff88-dev/arckhe-jev) · [curso JEV](https://linnoff88-dev.github.io/arckhe-decisions-jev/)
+- [Área JEV no ARCKHÉ AI Eventos](https://linnoff88-dev.github.io/arckhe-decisions-jev/guia/) · [projeto jev](https://github.com/linnoff88-dev/arckhe-jev) · [curso JEV](https://linnoff88-dev.github.io/arckhe-decisions-jev/guia/)
 
 Projeto educacional independente. Jev é um modelo da TypeSafe; Decisions API é um produto da OpenAI. Licença MIT.
 
